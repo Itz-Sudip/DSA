@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | [0037-sudoku-solver](https://github.com/Itz-Sudip/DSA/tree/master/0037-sudoku-solver) |
 | [0486-predict-the-winner](https://github.com/Itz-Sudip/DSA/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/Itz-Sudip/DSA/tree/master/0542-01-matrix) |
+| [0575-distribute-candies](https://github.com/Itz-Sudip/DSA/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Itz-Sudip/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Itz-Sudip/DSA/tree/master/0877-stone-game) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Itz-Sudip/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Itz-Sudip/DSA/tree/master/0037-sudoku-solver) |
+| [0575-distribute-candies](https://github.com/Itz-Sudip/DSA/tree/master/0575-distribute-candies) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Itz-Sudip/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Itz-Sudip/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Itz-Sudip/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
