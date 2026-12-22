@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | [0542-01-matrix](https://github.com/Itz-Sudip/DSA/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/Itz-Sudip/DSA/tree/master/0877-stone-game) |
 | [1143-longest-common-subsequence](https://github.com/Itz-Sudip/DSA/tree/master/1143-longest-common-subsequence) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Itz-Sudip/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3693-climbing-stairs-ii](https://github.com/Itz-Sudip/DSA/tree/master/3693-climbing-stairs-ii) |
 ## Breadth-First Search
 |  |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | [1021-remove-outermost-parentheses](https://github.com/Itz-Sudip/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/Itz-Sudip/DSA/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Itz-Sudip/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Itz-Sudip/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Itz-Sudip/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Itz-Sudip/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Itz-Sudip/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
