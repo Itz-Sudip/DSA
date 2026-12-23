@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | ------- |
 | [0031-next-permutation](https://github.com/Itz-Sudip/DSA/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/Itz-Sudip/DSA/tree/master/0037-sudoku-solver) |
+| [0059-spiral-matrix-ii](https://github.com/Itz-Sudip/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0486-predict-the-winner](https://github.com/Itz-Sudip/DSA/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/Itz-Sudip/DSA/tree/master/0542-01-matrix) |
 | [0575-distribute-candies](https://github.com/Itz-Sudip/DSA/tree/master/0575-distribute-candies) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Itz-Sudip/DSA/tree/master/0037-sudoku-solver) |
+| [0059-spiral-matrix-ii](https://github.com/Itz-Sudip/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0542-01-matrix](https://github.com/Itz-Sudip/DSA/tree/master/0542-01-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/Itz-Sudip/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1992-find-all-groups-of-farmland](https://github.com/Itz-Sudip/DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -286,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Itz-Sudip/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Simulation
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/Itz-Sudip/DSA/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
