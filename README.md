@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | ------- |
 | [0486-predict-the-winner](https://github.com/Itz-Sudip/DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Itz-Sudip/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Itz-Sudip/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Itz-Sudip/DSA/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Itz-Sudip/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Itz-Sudip/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | [0207-course-schedule](https://github.com/Itz-Sudip/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Itz-Sudip/DSA/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/Itz-Sudip/DSA/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/Itz-Sudip/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/Itz-Sudip/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Itz-Sudip/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1631-path-with-minimum-effort](https://github.com/Itz-Sudip/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Itz-Sudip/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0207-course-schedule](https://github.com/Itz-Sudip/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Itz-Sudip/DSA/tree/master/0210-course-schedule-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Itz-Sudip/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/Itz-Sudip/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Itz-Sudip/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1631-path-with-minimum-effort](https://github.com/Itz-Sudip/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -292,4 +295,8 @@ A collection of LeetCode questions to ace the coding interview! Here you will ge
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Itz-Sudip/DSA/tree/master/0059-spiral-matrix-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Itz-Sudip/DSA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
